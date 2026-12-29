@@ -1,0 +1,13 @@
+app/.venv/
+__pycache__/
+*.pyc
+app/db.sqlite3
+app/staticfiles/
+.env
+
+infra/.terraform/
+infra/.terraform.lock.hcl
+infra/*.tfstate
+infra/*.tfstate.*
+infra/terraform.tfvars
+infra/*.zip
